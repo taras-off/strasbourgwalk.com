@@ -22,7 +22,7 @@ It is easy to "see" the cathedral in twenty minutes: the facade, the nave, the c
 
 Start with the building itself: the facade, the interior, when to come, and what you will pay. If you want to understand the mechanism, the figures, and the 12:30 show, the [guide to the astronomical clock](/strasbourg-astronomical-clock/) goes into all of it. And if you want to understand what you are looking at rather than just look, we made the [TouringBee self-guided audio tour of Strasbourg](https://widgets.bokun.io/online-sales/8feb74ea-49b2-4653-82f6-4d95f0157cc9/experience/901818?lang=en), from €9.99.
 
-The nave has a midday break, so dropping in on the way past at lunchtime does not always work. Staying [on the Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&aid=1437498) {sponsored} puts you five minutes away, which makes the timetable easy to work around.
+The nave has a midday break, so dropping in on the way past at lunchtime does not always work. Staying [on the Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498) {sponsored} puts you five minutes away, which makes the timetable easy to work around.
 
 ## At a glance
 

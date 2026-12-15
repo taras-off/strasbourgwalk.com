@@ -21,7 +21,7 @@ State ancora organizzando il viaggio? Cominciate dalla nostra [guida completa di
 
 Partiamo dall'edificio: la facciata, l'interno, quando venire e quanto si spende. Se volete capire il meccanismo, le figure e lo spettacolo delle 12:30, la nostra [guida all'orologio astronomico](/it/strasbourg-astronomical-clock/) racconta tutto. E se volete capire quello che state guardando, e non solo guardarlo, abbiamo realizzato l'[audioguida TouringBee di Strasburgo](https://widgets.bokun.io/online-sales/8feb74ea-49b2-4653-82f6-4d95f0157cc9/experience/901818?lang=it), a partire da 9,99 €.
 
-La navata chiude all'ora di pranzo, quindi una visita improvvisata a metà giornata non sempre funziona. Alloggiando [sulla Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&aid=1437498) {sponsored} sarete a cinque minuti, e diventa facile organizzarsi in base agli orari.
+La navata chiude all'ora di pranzo, quindi una visita improvvisata a metà giornata non sempre funziona. Alloggiando [sulla Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498) {sponsored} sarete a cinque minuti, e diventa facile organizzarsi in base agli orari.
 
 ## In breve
 

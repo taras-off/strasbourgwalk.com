@@ -21,7 +21,7 @@ On peut « voir » la cathédrale en vingt minutes : la façade, la nef, l'horlo
 
 Commençons par l'édifice lui-même : la façade, l'intérieur, le meilleur moment pour venir et ce que tout cela coûte. Pour comprendre le mécanisme, les automates et la représentation de 12 h 30, notre [guide de l'horloge astronomique](/fr/strasbourg-astronomical-clock/) entre dans le détail. Et si vous voulez comprendre ce que vous voyez, et pas seulement regarder, nous avons conçu l'[audioguide TouringBee de Strasbourg](https://widgets.bokun.io/online-sales/8feb74ea-49b2-4653-82f6-4d95f0157cc9/experience/901818?lang=fr), à partir de 9,99 €.
 
-La nef ferme à l'heure du déjeuner, si bien qu'un passage improvisé en milieu de journée n'est pas toujours possible. En logeant [sur la Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&aid=1437498) {sponsored}, vous êtes à cinq minutes, et il devient facile de s'organiser en fonction des horaires.
+La nef ferme à l'heure du déjeuner, si bien qu'un passage improvisé en milieu de journée n'est pas toujours possible. En logeant [sur la Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498) {sponsored}, vous êtes à cinq minutes, et il devient facile de s'organiser en fonction des horaires.
 
 ## L'essentiel
 

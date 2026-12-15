@@ -21,7 +21,7 @@ Es fácil «ver» la catedral en veinte minutos: la fachada, la nave, el reloj y
 
 Empecemos por el edificio: la fachada, el interior, cuándo venir y cuánto cuesta. Si quiere entender el mecanismo, las figuras y la función de las 12:30, nuestra [guía del reloj astronómico](/es/strasbourg-astronomical-clock/) lo explica todo. Y si quiere entender lo que está viendo, y no solo mirarlo, hemos preparado la [audioguía TouringBee de Estrasburgo](https://widgets.bokun.io/online-sales/8feb74ea-49b2-4653-82f6-4d95f0157cc9/experience/901818?lang=es), desde 9,99 €.
 
-La nave cierra a mediodía, así que una visita improvisada a la hora de comer no siempre funciona. Si se aloja [en la Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&aid=1437498) {sponsored}, estará a cinco minutos y le resultará fácil adaptarse al horario.
+La nave cierra a mediodía, así que una visita improvisada a la hora de comer no siempre funciona. Si se aloja [en la Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498) {sponsored}, estará a cinco minutos y le resultará fácil adaptarse al horario.
 
 ## Lo esencial
 
