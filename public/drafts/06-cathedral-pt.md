@@ -21,7 +21,7 @@ Ainda está a planear a viagem? Comece pelo nosso [guia completo de Estrasburgo]
 
 Comecemos pelo próprio edifício: a fachada, o interior, quando vir e quanto custa. Se quiser compreender o mecanismo, as figuras e o espetáculo das 12h30, o nosso [guia do relógio astronómico](/pt/strasbourg-astronomical-clock/) explica tudo. E se quiser perceber o que está a ver, e não apenas olhar, preparámos o [audioguia TouringBee de Estrasburgo](https://widgets.bokun.io/online-sales/8feb74ea-49b2-4653-82f6-4d95f0157cc9/experience/901818?lang=pt), a partir de 9,99 €.
 
-A nave fecha à hora de almoço, por isso uma visita improvisada a meio do dia nem sempre resulta. Ficando [na Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498) {sponsored}, estará a cinco minutos, o que facilita adaptar-se aos horários.
+A nave fecha à hora de almoço, por isso uma visita improvisada a meio do dia nem sempre resulta. Ficando [na Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498&label=strasbourgwalk) {sponsored}, estará a cinco minutos, o que facilita adaptar-se aos horários.
 
 ## O essencial
 

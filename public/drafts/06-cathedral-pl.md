@@ -21,7 +21,7 @@ Katedrę łatwo „zobaczyć” w dwadzieścia minut: fasada, nawa, zegar — i 
 
 Zacznijmy od samej budowli: fasady, wnętrza, najlepszej pory na wizytę i kosztów. Jeśli chcecie zrozumieć mechanizm, figury i pokaz o 12:30, wszystko wyjaśnia nasz [przewodnik po zegarze astronomicznym](/pl/strasbourg-astronomical-clock/). A jeśli chcecie rozumieć to, co widzicie, a nie tylko patrzeć, przygotowaliśmy [audioprzewodnik TouringBee po Strasburgu](https://widgets.bokun.io/online-sales/8feb74ea-49b2-4653-82f6-4d95f0157cc9/experience/901818?lang=pl), od 9,99 €.
 
-Nawa ma przerwę w porze obiadowej, więc spontaniczne wejście „po drodze” w środku dnia nie zawsze się udaje. Nocując [na Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498) {sponsored}, macie do katedry pięć minut i łatwo dopasujecie się do godzin otwarcia.
+Nawa ma przerwę w porze obiadowej, więc spontaniczne wejście „po drodze” w środku dnia nie zawsze się udaje. Nocując [na Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498&label=strasbourgwalk) {sponsored}, macie do katedry pięć minut i łatwo dopasujecie się do godzin otwarcia.
 
 ## Najważniejsze informacje
 

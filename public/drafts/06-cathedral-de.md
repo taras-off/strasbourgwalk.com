@@ -21,7 +21,7 @@ Man kann das Münster in zwanzig Minuten „abhaken“: Fassade, Kirchenschiff, 
 
 Fangen wir mit dem Bau selbst an: der Fassade, dem Inneren, der besten Besuchszeit und den Kosten. Wer den Mechanismus, die Figuren und die Vorführung um 12:30 Uhr verstehen will, findet alles in unserem [Ratgeber zur astronomischen Uhr](/de/strasbourg-astronomical-clock/). Und wenn Sie verstehen möchten, was Sie sehen, statt nur hinzuschauen, haben wir den [TouringBee-Audioguide für Straßburg](https://widgets.bokun.io/online-sales/8feb74ea-49b2-4653-82f6-4d95f0157cc9/experience/901818?lang=de) entwickelt, ab 9,99 €.
 
-Das Kirchenschiff hat eine Mittagspause, ein spontaner Besuch im Vorbeigehen um die Mittagszeit klappt also nicht immer. Wer [auf der Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498) {sponsored} übernachtet, ist in fünf Minuten da, und man kann sich leicht nach den Öffnungszeiten richten.
+Das Kirchenschiff hat eine Mittagspause, ein spontaner Besuch im Vorbeigehen um die Mittagszeit klappt also nicht immer. Wer [auf der Grande Île](https://www.booking.com/searchresults.html?ss=Strasbourg&dest_id=-1471697&dest_type=city&aid=1437498&label=strasbourgwalk) {sponsored} übernachtet, ist in fünf Minuten da, und man kann sich leicht nach den Öffnungszeiten richten.
 
 ## Auf einen Blick
 
